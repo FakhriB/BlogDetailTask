@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\FakhriB\\Source\\Repos\\ExpertUIVM\\Fiorello\\Fiorello.csproj": {}
+    "C:\\Users\\FakhriB\\source\\repos\\ExpertUI\\Fiorello\\Fiorello.csproj": {}
   },
   "projects": {
-    "C:\\Users\\FakhriB\\Source\\Repos\\ExpertUIVM\\Fiorello\\Fiorello.csproj": {
+    "C:\\Users\\FakhriB\\source\\repos\\ExpertUI\\Fiorello\\Fiorello.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\FakhriB\\Source\\Repos\\ExpertUIVM\\Fiorello\\Fiorello.csproj",
+        "projectUniqueName": "C:\\Users\\FakhriB\\source\\repos\\ExpertUI\\Fiorello\\Fiorello.csproj",
         "projectName": "Fiorello",
-        "projectPath": "C:\\Users\\FakhriB\\Source\\Repos\\ExpertUIVM\\Fiorello\\Fiorello.csproj",
+        "projectPath": "C:\\Users\\FakhriB\\source\\repos\\ExpertUI\\Fiorello\\Fiorello.csproj",
         "packagesPath": "C:\\Users\\FakhriB\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\FakhriB\\Source\\Repos\\ExpertUIVM\\Fiorello\\obj\\",
+        "outputPath": "C:\\Users\\FakhriB\\source\\repos\\ExpertUI\\Fiorello\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "cGHsB3+jah8=",
+  "dgSpecHash": "8662xcQXJ14=",
   "success": true,
-  "projectFilePath": "C:\\Users\\FakhriB\\Source\\Repos\\ExpertUIVM\\Fiorello\\Fiorello.csproj",
+  "projectFilePath": "C:\\Users\\FakhriB\\source\\repos\\ExpertUI\\Fiorello\\Fiorello.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\FakhriB\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\FakhriB\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
