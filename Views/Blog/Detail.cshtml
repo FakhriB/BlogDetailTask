@@ -1,0 +1,120 @@
+﻿@model BlogDetailVM
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Detail</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Georgia", serif;
+            background-color: #fafafa;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .blog-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .blog-header span {
+            font-size: 14px;
+            color: #999;
+            letter-spacing: 1px;
+        }
+
+        .blog-header h1 {
+            font-size: 42px;
+            font-weight: 400;
+            margin: 15px 0;
+        }
+
+        .blog-image {
+            margin: 40px 0;
+        }
+
+        .blog-image img {
+            width: 100%;
+            border-radius: 6px;
+        }
+
+        .blog-content p {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            color: #555;
+        }
+
+        .blog-footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e5e5;
+            font-size: 14px;
+            color: #888;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .blog-footer a {
+            text-decoration: none;
+            color: #888;
+        }
+
+        .blog-footer a:hover {
+            color: #e55472;
+        }
+
+            .blog-content p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="blog-header">
+            <span>DECEMBER 12, 2025 · FLOWERS</span>
+            <h1>FlowerPower</h1>
+        </div>
+
+        <div class="blog-image">
+            <img src="~/assets/img/@Model.BlogImage
+               .FirstOrDefault(m => m.Ismain).Image">
+        </div>
+
+        <div class="blog-content">
+            <p>
+                Flowers have a language of their own. Each bloom carries a story, a feeling,
+                and a quiet elegance that transforms any space into something magical.
+            </p>
+
+            <p>
+                At Fiorello, we believe flowers are more than decorations. They are moments,
+                memories, and emotions wrapped in petals. Our arrangements are crafted with
+                love, creativity, and attention to detail.
+            </p>
+
+            <p>
+                Whether it’s a simple bouquet or a grand celebration, the beauty of flowers
+                lies in their ability to speak when words fall short.
+            </p>
+        </div>
+
+        <div class="blog-footer">
+            <span>Written by Admin</span>
+            <a href="#">← Back to Blog</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

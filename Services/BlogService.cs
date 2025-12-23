@@ -29,5 +29,24 @@ namespace Fiorello.Services
                 . ToListAsync();
             return blogs;
         }
+
+        public async Task<BlogDetailVM> GetById(int? id)
+        {
+            var blog = await _context.Blogs.Include(im=>im.BlogImages)
+                .FirstOrDefaultAsync(b => b.Id == id);
+            if (blog == null) return null;
+
+            return new BlogDetailVM
+            {
+                Id = blog.Id,
+                Title = blog.Title,
+                Description = blog.Description,
+                TeacherName = blog.TeacherName,
+                BlogImage = new BlogDetailUIVM
+                {
+                    Image = blog.BlogImages.FirstOrDefault(i => i.IsMain)?.Image
+                }
+            };
+        }
     }
 }

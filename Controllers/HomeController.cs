@@ -44,7 +44,7 @@ namespace Fiorello.Controllers
             {
                 Sliders = sliders,
                 SliderInfo = sliderInfo,
-                Blogs = blogs,
+                Blogs = blogs.Take(3),
                 Experts = experts
             };
 
